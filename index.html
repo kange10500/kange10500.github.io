@@ -655,10 +655,16 @@
           </div>
         </li>
         <li data-cat="risque">
-          <div><h3>Indicateurs de risque de marché</h3><p class="meta">Fév. – mars 2026.</p><ul class="pills" aria-label="Technologies"><li>Python</li><li>Power BI</li></ul></div>
+          <div><h3>Pétrole WTI : modèle à deux facteurs de Schwartz et Smith</h3><p class="meta">Fév. 2026, projet de groupe (cours Marchés des matières premières, Master 2), cinq auteurs.</p><ul class="pills" aria-label="Technologies"><li>Python</li><li>Filtre de Kalman</li><li>Monte Carlo</li><li>Power BI</li></ul></div>
           <div class="body">
-            <p>Modélisation d'un processus stochastique sur 26 ans de données de marché. VaR et CVaR à 95 %, documentées et restituées dans des tableaux de bord pour un public non technique. Mené en autonomie, avec le mentorat informel d'un responsable quantitatif.</p>
-            <p class="soon">Code en cours de mise en ligne.</p>
+            <p>Modélisation de 26 ans de contrats à terme WTI (2000 – février 2026). Le prix est décomposé en un équilibre de long terme et un écart transitoire qui revient vers lui ; le modèle est calibré par filtre de Kalman et maximum de vraisemblance, puis projeté à 12 mois par Monte Carlo et soumis à un choc pétrolier de +30 %. Les résultats sont restitués dans six graphiques interactifs et un tableau de bord Power BI.</p>
+            <p class="result">Au 2 février 2026, le modèle situe l'équilibre de long terme à <b>56,9 $</b> le baril et le prix spot modélisé à <b>57,7 $</b>.</p>
+            <details class="dig"><summary>Défi, démarche, limite</summary><dl>
+              <dt>Défi</dt><dd>Les contrats ont une échéance qui change chaque jour : il faut les ramener à des maturités fixes avant de pouvoir filtrer.</dd>
+              <dt>Démarche</dt><dd>Interpoler trois piliers (20, 40 et 60 jours), estimer les huit paramètres par vraisemblance, puis séparer les deux facteurs.</dd>
+              <dt>Limite</dt><dd>La corrélation entre les deux facteurs est calibrée mais pas simulée, les piliers sont courts, et l'ajustement est mesuré dans l'échantillon. Ces limites sont listées dans le <a href="https://github.com/kange10500/schwartz-smith-petrole-wti">README</a>.</dd>
+            </dl></details>
+            <p class="code"><a href="https://github.com/kange10500/schwartz-smith-petrole-wti">Code sur GitHub</a></p>
           </div>
         </li>
         <li data-cat="data">
