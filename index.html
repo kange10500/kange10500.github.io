@@ -668,10 +668,16 @@
           </div>
         </li>
         <li data-cat="data">
-          <div><h3>Challenge Data ENS avec CFM</h3><p class="meta">Déc. 2025 – mars 2026.</p><ul class="pills" aria-label="Technologies"><li>Python</li><li>LightGBM</li></ul></div>
+          <div><h3>Challenge Data ENS avec CFM</h3><p class="meta">Déc. 2025 – mars 2026, en binôme avec Aquilas Yoboué.</p><ul class="pills" aria-label="Technologies"><li>Python</li><li>LightGBM</li><li>Optuna</li><li>scikit-learn</li></ul></div>
           <div class="body">
-            <p>Classification avec ingénierie des variables et optimisation des hyperparamètres, validée en walk-forward. Score final supérieur au benchmark officiel du challenge.</p>
-            <p class="soon">Code en cours de mise en ligne.</p>
+            <p>Prédire la direction du rendement de fin de séance (baisse, neutre, hausse) d'une action américaine à partir de ses 53 premiers rendements de 5 minutes. 88 variables (statistiques, trajectoire cumulée, RSI, fenêtres ouverture, milieu et fin de séance), réglage par Optuna, puis vote pondéré de LightGBM, ExtraTrees, RandomForest et XGBoost.</p>
+            <p class="result">Validation croisée à 5 blocs groupés par jour, sur 843 299 observations : <b>46,0 %</b> d'exactitude (± 0,4) pour le vote, contre <b>45,6 %</b> pour LightGBM seul. Le gain vient surtout de la classe neutre (rappel de 61 %) : quand le modèle choisit une direction, il n'a raison que dans <b>51,7 %</b> des cas. Le benchmark officiel du challenge est de 41,74 %.</p>
+            <details class="dig"><summary>Défi, démarche, limite</summary><dl>
+              <dt>Défi</dt><dd>Un rapport signal sur bruit très faible : trois classes, et une exactitude de 33 % pour un tirage au hasard.</dd>
+              <dt>Démarche</dt><dd>Construire des variables sur la trajectoire de la journée, régler LightGBM, puis combiner quatre modèles pour réduire la variance.</dd>
+              <dt>Limite</dt><dd>Les blocs de validation sont groupés par jour alors que le test du challenge contient des actions absentes de l'entraînement, et mon score de validation croisée n'est pas le score du classement officiel. Détails dans le <a href="https://github.com/kange10500/challenge-ens-cfm-intraday">README</a>.</dd>
+            </dl></details>
+            <p class="code"><a href="https://github.com/kange10500/challenge-ens-cfm-intraday">Code sur GitHub</a></p>
           </div>
         </li>
         <li data-cat="data">
