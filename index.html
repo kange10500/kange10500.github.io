@@ -1,6 +1,11 @@
 <!doctype html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Portfolio de Damaud Ange Kouamé</title>
+<meta name="description" content="Damaud Ange Kouamé, Master 2 Ingénierie Économique et Financière (Rennes). Finance quantitative : valorisation, risque de marché et de contrepartie. Projets, notes de recherche et mémoire.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Damaud Ange Kouamé : finance quantitative">
+<meta property="og:description" content="Valorisation, risque de marché et de contrepartie. Projets, notes de recherche hebdomadaires et mémoire sur la connectivité des crypto-actifs.">
+<meta property="og:url" content="https://kange10500.github.io/">
 </head><body>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -360,9 +365,9 @@
     <p class="cmd" aria-hidden="true"><span>RISQUE</span> <b>&lt;GO&gt;</b><i class="caret"></i></p>
     <p class="badge">Disponible immédiatement · Île-de-France</p>
     <h1>Damaud Ange Kouamé</h1>
-    <p class="role">Risque de marché, ALM, modélisation quantitative</p>
+    <p class="role">Finance quantitative : valorisation, risque de marché et de contrepartie</p>
     <p class="lede">Je mesure le risque et je teste si la mesure tient. Mes projets partent des données, estiment des modèles de volatilité et de dépendance, puis les soumettent à un backtesting, y compris quand le résultat est négatif.</p>
-    <p class="status">Diplômé du Master 2 Ingénierie Économique et Financière, mention Bien, Université de Rennes (2026). Je cherche un premier poste en risque de marché, ALM ou analyse quantitative, en CDI de préférence. Île-de-France, disponible immédiatement.</p>
+    <p class="status">Diplômé du Master 2 Ingénierie Économique et Financière, mention Bien, Université de Rennes (2026). Je cherche un premier poste d'analyste quantitatif, en risque de marché ou en ALM, en CDI de préférence. Île-de-France, disponible immédiatement.</p>
     <div class="cta">
       <a class="btn primary" href="#projets">Voir mes projets</a>
       <a class="btn ghost" href="#contact">Me contacter</a>
@@ -468,9 +473,9 @@
         <div class="avatar" aria-hidden="true">AK</div>
         <div>
           <p>Je suis diplômé du Master 2 Ingénierie Économique et Financière de l'Université de Rennes (mention Bien, 2026). Je mesure le risque de marché et je vérifie que la mesure tient : estimation, backtesting, et publication des résultats négatifs.</p>
-          <p>Je cherche un premier poste en risque de marché, en ALM ou en analyse quantitative, en Île-de-France ou en mobilité en France.</p>
+          <p>Je cherche un premier poste d'analyste quantitatif, en risque de marché ou en ALM, en Île-de-France ou en mobilité en France.</p>
           <ul class="pills" aria-label="Centres d'intérêt">
-            <li>Risque de marché</li><li>ALM</li><li>Backtesting</li><li>Dérivés</li><li>Crypto-actifs</li><li>Data science financière</li>
+            <li>Valorisation</li><li>Risque de contrepartie (CVA)</li><li>Risque de marché</li><li>Backtesting</li><li>Dérivés</li><li>Crypto-actifs</li>
           </ul>
           <p class="aboutlinks"><a href="https://github.com/kange10500">GitHub</a> · <a href="https://www.linkedin.com/in/damaud-ange-kouame">LinkedIn</a> · <button type="button" class="linklike" id="cv-open">Prévisualiser mon CV</button></p>
         </div>
@@ -482,19 +487,19 @@
       <p class="intro">Trois domaines, avec pour chacun ce que j'ai effectivement produit ou étudié.</p>
       <div class="domains">
         <div>
+          <h3>Valorisation et risque de contrepartie</h3>
+          <p>CVA en Python, profil d'exposition d'un swap de taux, valorisation prudente, calibration d'un modèle de Hull-White sur des swaptions.</p>
+          <p class="proof">Quatre notes de recherche publiées (3 novembre, 10 novembre, 15 décembre, 22 décembre).</p>
+        </div>
+        <div>
           <h3>Risque de marché</h3>
           <p>VaR historique, paramétrique et Monte Carlo, CVaR, GARCH univarié et multivarié, tests de Kupiec et de Christoffersen, lecture des zones de Bâle.</p>
           <p class="proof">Trois dépôts publics : backtesting belge, portfolio-risk-system, Derivatives-Risk-Engine.</p>
         </div>
         <div>
-          <h3>ALM</h3>
-          <p>Risque de taux et de liquidité, gaps, sensibilité de la marge nette d'intérêt et de la valeur économique, ratios réglementaires LCR et NSFR, cadre de Bâle.</p>
-          <p class="proof">Formation : cours Risques bancaires du Master 2. Pas encore de projet publié.</p>
-        </div>
-        <div>
           <h3>Modélisation quantitative</h3>
-          <p>Black-Scholes, arbres binomiaux, Monte Carlo, grecques et couverture, courbes de taux, apprentissage supervisé validé en walk-forward.</p>
-          <p class="proof">Un mémoire de recherche, un challenge de data science, un modèle de pricing et de couverture.</p>
+          <p>Black-Scholes, arbres binomiaux, Monte Carlo, grecques et couverture, filtre de Kalman, courbes de taux, apprentissage supervisé évalué par validation croisée.</p>
+          <p class="proof">Un mémoire de recherche, un modèle à deux facteurs sur le pétrole, un challenge de data science, un moteur de pricing.</p>
         </div>
       </div>
     </section>
@@ -531,7 +536,7 @@
         <p class="sr-only" id="fig-live" aria-live="polite"></p>
         <p class="note">Les rôles s'inversent d'une bande à l'autre : dire qu'un actif est « émetteur net » n'a de sens qu'avec un horizon précisé. Dix des douze soldes nets par bande excluent zéro à 95 % (bootstrap).</p>
       </figure>
-      <p class="code" style="margin-top:18px"><a href="https://github.com/kange10500">Code et documentation sur GitHub</a></p>
+      <p class="soon" style="margin-top:18px">Code et documentation du mémoire en cours de mise en ligne.</p>
     </section>
 
     <section id="notes">
@@ -605,9 +610,42 @@
         <button type="button" data-f="all" aria-pressed="true">Tous</button>
         <button type="button" data-f="risque" aria-pressed="false">Risque de marché</button>
         <button type="button" data-f="derives" aria-pressed="false">Dérivés</button>
-        <button type="button" data-f="data" aria-pressed="false">Data et crédit</button>
+        <button type="button" data-f="data" aria-pressed="false">Data science</button>
       </div>
       <ul class="projects" id="plist">
+        <li data-cat="risque">
+          <div><h3>Pétrole WTI : modèle à deux facteurs de Schwartz et Smith</h3><p class="meta">Fév. 2026, projet de groupe (cours Marchés des matières premières, Master 2), cinq auteurs.</p><ul class="pills" aria-label="Technologies"><li>Python</li><li>Filtre de Kalman</li><li>Monte Carlo</li><li>Power BI</li></ul></div>
+          <div class="body">
+            <p>Modélisation de 26 ans de contrats à terme WTI (2000 – février 2026). Le prix est décomposé en un équilibre de long terme et un écart transitoire qui revient vers lui ; le modèle est calibré par filtre de Kalman et maximum de vraisemblance, puis projeté à 12 mois par Monte Carlo et soumis à un choc pétrolier de +30 %. Les résultats sont restitués dans six graphiques interactifs et un tableau de bord Power BI.</p>
+            <p class="result">Au 2 février 2026, le modèle situe l'équilibre de long terme à <b>56,9 $</b> le baril et le prix spot modélisé à <b>57,7 $</b>.</p>
+            <details class="dig"><summary>Défi, démarche, limite</summary><dl>
+              <dt>Défi</dt><dd>Les contrats ont une échéance qui change chaque jour : il faut les ramener à des maturités fixes avant de pouvoir filtrer.</dd>
+              <dt>Démarche</dt><dd>Interpoler trois piliers (20, 40 et 60 jours), estimer les huit paramètres par vraisemblance, puis séparer les deux facteurs.</dd>
+              <dt>Limite</dt><dd>La corrélation entre les deux facteurs est calibrée mais pas simulée, les piliers sont courts, et l'ajustement est mesuré dans l'échantillon. Ces limites sont listées dans le <a href="https://github.com/kange10500/schwartz-smith-petrole-wti">README</a>.</dd>
+            </dl></details>
+            <p class="code"><a href="https://github.com/kange10500/schwartz-smith-petrole-wti">Code sur GitHub</a></p>
+          </div>
+        </li>
+        <li data-cat="derives">
+          <div><h3>Derivatives-Risk-Engine</h3><p class="meta">Projet personnel, 14 tests unitaires.</p><ul class="pills" aria-label="Technologies"><li>Python</li><li>Black-Scholes</li><li>Monte Carlo</li></ul></div>
+          <div class="body">
+            <p>Pricing de dérivés d'actions et de taux, grecques, couverture en delta, valorisation d'un swap de taux (DV01), VaR delta-gamma.</p>
+            <p class="result">Trois méthodes convergent sur un call européen : Black-Scholes <b>8,5437</b>, Monte Carlo <b>8,5484</b>, arbre CRR <b>8,5398</b>. La VaR à 99 % d'un portefeuille d'options passe de 956 € (delta) à 862 € (delta-gamma).</p>
+            <details class="dig"><summary>Défi, démarche</summary><dl>
+              <dt>Défi</dt><dd>S'assurer que le pricing est juste avant d'en tirer un risque.</dd>
+              <dt>Démarche</dt><dd>Recouper trois méthodes indépendantes sur le même call et couvrir le code par 14 tests unitaires.</dd>
+            </dl></details>
+            <p class="code"><a href="https://github.com/kange10500/Derivatives-Risk-Engine">Code sur GitHub</a></p>
+          </div>
+        </li>
+        <li data-cat="derives">
+          <div><h3>Pricing d'options et couverture en delta</h3><p class="meta">Mars – mai 2025, Master 1, en binôme avec Dayan Koffi. Repris et étendu en octobre 2026.</p><ul class="pills" aria-label="Technologies"><li>Excel</li><li>Black-Scholes</li></ul></div>
+          <div class="body">
+            <p>Calls et puts européens sur LVMH et THALES par Black-Scholes, volatilité historique estimée avant la date de valorisation, parité put-call vérifiée. Grecques (Delta, Gamma, Vega, Thêta) sur la vie de l'option, grille spot × volatilité, couverture en delta d'un portefeuille de 10 actions LVMH par des puts.</p>
+            <p class="result">Un call LVMH vaut <b>15 % de plus</b> avec la volatilité réalisée (32 %) qu'avec la volatilité historique utilisée (28 %). Sur la période, la couverture ne réduit pas sensiblement le risque quotidien : elle coûte la prime quand le marché monte.</p>
+            <p class="code"><a href="https://github.com/kange10500/options-pricing-black-scholes">Code sur GitHub</a></p>
+          </div>
+        </li>
         <li data-cat="risque">
           <div><h3>Backtesting de la VaR sur le marché belge</h3><p class="meta">Nov. 2025 – janv. 2026, en binôme avec Marc-Allan Monin.</p><ul class="pills" aria-label="Technologies"><li>WinRATS</li><li>Python</li><li>Excel</li></ul></div>
           <div class="body">
@@ -634,39 +672,6 @@
             <p class="code"><a href="https://github.com/kange10500/portfolio-risk-system">Code sur GitHub</a></p>
           </div>
         </li>
-        <li data-cat="derives">
-          <div><h3>Derivatives-Risk-Engine</h3><p class="meta">Projet personnel, 14 tests unitaires.</p><ul class="pills" aria-label="Technologies"><li>Python</li><li>Black-Scholes</li><li>Monte Carlo</li></ul></div>
-          <div class="body">
-            <p>Pricing de dérivés d'actions et de taux, grecques, couverture en delta, valorisation d'un swap de taux (DV01), VaR delta-gamma.</p>
-            <p class="result">Trois méthodes convergent sur un call européen : Black-Scholes <b>8,5437</b>, Monte Carlo <b>8,5484</b>, arbre CRR <b>8,5398</b>. La VaR à 99 % d'un portefeuille d'options passe de 956 € (delta) à 862 € (delta-gamma).</p>
-            <details class="dig"><summary>Défi, démarche</summary><dl>
-              <dt>Défi</dt><dd>S'assurer que le pricing est juste avant d'en tirer un risque.</dd>
-              <dt>Démarche</dt><dd>Recouper trois méthodes indépendantes sur le même call et couvrir le code par 14 tests unitaires.</dd>
-            </dl></details>
-            <p class="code"><a href="https://github.com/kange10500/Derivatives-Risk-Engine">Code sur GitHub</a></p>
-          </div>
-        </li>
-        <li data-cat="derives">
-          <div><h3>Pricing d'options et couverture en delta</h3><p class="meta">Mars – mai 2025, Master 1, en binôme avec Dayan Koffi. Repris et étendu en octobre 2026.</p><ul class="pills" aria-label="Technologies"><li>Excel</li><li>Black-Scholes</li></ul></div>
-          <div class="body">
-            <p>Calls et puts européens sur LVMH et THALES par Black-Scholes, volatilité historique estimée avant la date de valorisation, parité put-call vérifiée. Grecques (Delta, Gamma, Vega, Thêta) sur la vie de l'option, grille spot × volatilité, couverture en delta d'un portefeuille de 10 actions LVMH par des puts.</p>
-            <p class="result">Un call LVMH vaut <b>15 % de plus</b> avec la volatilité réalisée (32 %) qu'avec la volatilité historique utilisée (28 %). Sur la période, la couverture ne réduit pas sensiblement le risque quotidien : elle coûte la prime quand le marché monte.</p>
-            <p class="code"><a href="https://github.com/kange10500/options-pricing-black-scholes">Code sur GitHub</a></p>
-          </div>
-        </li>
-        <li data-cat="risque">
-          <div><h3>Pétrole WTI : modèle à deux facteurs de Schwartz et Smith</h3><p class="meta">Fév. 2026, projet de groupe (cours Marchés des matières premières, Master 2), cinq auteurs.</p><ul class="pills" aria-label="Technologies"><li>Python</li><li>Filtre de Kalman</li><li>Monte Carlo</li><li>Power BI</li></ul></div>
-          <div class="body">
-            <p>Modélisation de 26 ans de contrats à terme WTI (2000 – février 2026). Le prix est décomposé en un équilibre de long terme et un écart transitoire qui revient vers lui ; le modèle est calibré par filtre de Kalman et maximum de vraisemblance, puis projeté à 12 mois par Monte Carlo et soumis à un choc pétrolier de +30 %. Les résultats sont restitués dans six graphiques interactifs et un tableau de bord Power BI.</p>
-            <p class="result">Au 2 février 2026, le modèle situe l'équilibre de long terme à <b>56,9 $</b> le baril et le prix spot modélisé à <b>57,7 $</b>.</p>
-            <details class="dig"><summary>Défi, démarche, limite</summary><dl>
-              <dt>Défi</dt><dd>Les contrats ont une échéance qui change chaque jour : il faut les ramener à des maturités fixes avant de pouvoir filtrer.</dd>
-              <dt>Démarche</dt><dd>Interpoler trois piliers (20, 40 et 60 jours), estimer les huit paramètres par vraisemblance, puis séparer les deux facteurs.</dd>
-              <dt>Limite</dt><dd>La corrélation entre les deux facteurs est calibrée mais pas simulée, les piliers sont courts, et l'ajustement est mesuré dans l'échantillon. Ces limites sont listées dans le <a href="https://github.com/kange10500/schwartz-smith-petrole-wti">README</a>.</dd>
-            </dl></details>
-            <p class="code"><a href="https://github.com/kange10500/schwartz-smith-petrole-wti">Code sur GitHub</a></p>
-          </div>
-        </li>
         <li data-cat="data">
           <div><h3>Challenge Data ENS avec CFM</h3><p class="meta">Déc. 2025 – mars 2026, en binôme avec Aquilas Yoboué.</p><ul class="pills" aria-label="Technologies"><li>Python</li><li>LightGBM</li><li>Optuna</li><li>scikit-learn</li></ul></div>
           <div class="body">
@@ -678,20 +683,6 @@
               <dt>Limite</dt><dd>Les blocs de validation sont groupés par jour alors que le test du challenge contient des actions absentes de l'entraînement, et mon score de validation croisée n'est pas le score du classement officiel. Détails dans le <a href="https://github.com/kange10500/challenge-ens-cfm-intraday">README</a>.</dd>
             </dl></details>
             <p class="code"><a href="https://github.com/kange10500/challenge-ens-cfm-intraday">Code sur GitHub</a></p>
-          </div>
-        </li>
-        <li data-cat="data">
-          <div><h3>Base analytique multi-sources</h3><p class="meta">Nov. – déc. 2025.</p><ul class="pills" aria-label="Technologies"><li>SAS</li></ul></div>
-          <div class="body">
-            <p>Programme documenté qui interroge, croise et fiabilise quatre tables clients liées (clients, comptes, transactions, crédits ; plus de 28 000 lignes) : jointures, contrôles de cohérence, indicateurs par client, table analytique finale.</p>
-            <p class="soon">Code en cours de mise en ligne.</p>
-          </div>
-        </li>
-        <li data-cat="data">
-          <div><h3>Score de risque de crédit</h3><p class="meta">2024 – 2025.</p><ul class="pills" aria-label="Technologies"><li>Python</li><li>R</li></ul></div>
-          <div class="body">
-            <p>Probabilité de défaut sur les données German Credit : nettoyage, ingénierie des variables, segmentation des variables explicatives, régression logistique. Pouvoir discriminant évalué par la courbe ROC et l'AUC.</p>
-            <p class="soon">Code en cours de mise en ligne.</p>
           </div>
         </li>
       </ul>
@@ -720,7 +711,7 @@
       <dl class="skills">
         <div><dt>Risque et économétrie</dt><dd>VAR, décomposition de la variance de l'erreur de prévision, bandes de fréquence, GARCH, quantiles, bootstrap, VaR et CVaR, backtesting (Kupiec, Christoffersen), facteurs de risque. Gestion actif-passif, risque de taux et de liquidité, réglementation Bâle.</dd></div>
         <div><dt>Dérivés</dt><dd>Black-Scholes, arbres binomiaux, Monte Carlo, grecques, couverture en delta, volatilité implicite, swaps de taux.</dd></div>
-        <div><dt>Modélisation prédictive</dt><dd>Classification, régression logistique, gradient boosting, validation par ROC/AUC, validation croisée et walk-forward.</dd></div>
+        <div><dt>Modélisation prédictive</dt><dd>Classification, régression logistique, gradient boosting, validation par ROC/AUC, validation croisée groupée.</dd></div>
         <div><dt>Langages</dt><dd>Python (pandas, scikit-learn, arch, LightGBM), R, SAS, SQL, VBA, WinRATS.</dd></div>
         <div><dt>Données et restitution</dt><dd>Jointures multi-sources, tables analytiques, Power BI, Plotly, Excel avancé.</dd></div>
         <div><dt>Marchés</dt><dd>Certification Bloomberg Market Concepts : marchés actions, taux, change.</dd></div>
@@ -730,7 +721,7 @@
 
     <section id="contact">
       <h2 class="sec">Contact</h2>
-      <p class="intro">Un poste en risque de marché, en ALM ou en analyse quantitative, ou une question sur mon mémoire : écrivez-moi.</p>
+      <p class="intro">Un poste d'analyste quantitatif, en risque de marché ou en ALM, ou une question sur mon mémoire : écrivez-moi.</p>
       <ul class="contact-list">
         <li><span>Courriel</span><a href="mailto:kange10500@gmail.com">kange10500@gmail.com</a></li>
         <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/damaud-ange-kouame">damaud-ange-kouame</a></li>
