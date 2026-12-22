@@ -536,7 +536,7 @@
 
     <section id="notes">
       <h2 class="sec">Notes de recherche</h2>
-      <p class="intro">Une note par mardi sur LinkedIn : chaque chiffre vient d'un calcul refaisable, et chaque note dit ce que son modèle ne contient pas. Les notes des 3, 10 et 17 novembre s'affichent à leur date de parution.</p>
+      <p class="intro">Une note par mardi sur LinkedIn : chaque chiffre vient d'un calcul refaisable, et chaque note dit ce que son modèle ne contient pas. Chaque note s'affiche à sa date de parution.</p>
       <ul class="projects" id="nlist">
         <li data-date="2026-10-16">
           <div><h3>Gestion des risques en BFI : cinq points de tension en 2026</h3><p class="meta">16 octobre 2026</p></div>
@@ -571,6 +571,27 @@
           <div class="body">
             <p>Portefeuille de 100 M€ à l'image du CAC 40, par secteur. <b>Le scénario Covid rejoué donne 37,2 M€, environ quatre fois l'ES à 10 jours (9,34 M€)</b> ; les corrélations de crise ajoutent 33 % ; ni la VaR historique ni la VaR EWMA ne passent tous les tests de backtesting.</p>
             <p class="code"><a href="notes/2026-11-17_ce-que-la-VaR-ne-voit-pas.pdf">Lire la note (PDF)</a> · <a href="https://github.com/kange10500/notes-risque-finance/tree/main/var-cac40-stress">Code sur GitHub</a></p>
+          </div>
+        </li>
+        <li data-date="2026-11-24">
+          <div><h3>Quand les mauvais jours s'enchaînent : ES à 10 jours et regroupement de volatilité</h3><p class="meta">24 novembre 2026</p></div>
+          <div class="body">
+            <p>Le regroupement de volatilité explique-t-il l'écart entre l'ES à 10 jours (9,4 M€) et le scénario Covid (37,2 M€) ? <b>Depuis la veille du Covid, l'ES filtrée par un GJR-GARCH (10,7 M€) ne couvre que 29 % de la perte rejouée</b> ; depuis le pic du 13 mars 2020, elle atteint 78,5 M€ : une limite fondée sur ce chiffre se resserre au pire moment.</p>
+            <p class="code"><a href="notes/2026-11-24_quand-les-mauvais-jours-s-enchainent.pdf">Lire la note (PDF)</a></p>
+          </div>
+        </li>
+        <li data-date="2026-12-15">
+          <div><h3>Du profil d'exposition au CVA : un swap de taux dans un modèle de Hull-White</h3><p class="meta">15 décembre 2026</p></div>
+          <div class="body">
+            <p>Swap payeur à 10 ans de 100 M€. <b>PFE à 99 % de 23,96 M€, soit 4,5 fois l'EE ; CVA de 284 072 € sans collatéral, 23 801 € avec marge de variation et MPOR de 10 jours</b> (8,4 %). Le CVA collatéralisé croît comme la racine carrée de la MPOR. Courbe et paramètres illustratifs.</p>
+            <p class="code"><a href="notes/2026-12-15_du-profil-d-exposition-au-CVA.pdf">Lire la note (PDF)</a></p>
+          </div>
+        </li>
+        <li data-date="2026-12-22">
+          <div><h3>Calibrer un modèle de Hull-White sur des swaptions</h3><p class="meta">22 décembre 2026</p></div>
+          <div class="body">
+            <p>Prix de Jamshidian validés par la parité payeur-receveur et Monte Carlo, calibration sur cinq swaptions co-terminaux à 10 ans. <b>Erreur plancher de 2,28 points de base ; le retour à la moyenne est mal identifié</b> (σ optimal de 0,81 à 1,00 % pour a de 0,005 à 0,05). Delta de couverture d'un swaption 5 ans sur 5 ans : 0,449, et non 0,5.</p>
+            <p class="code"><a href="notes/2026-12-22_calibrer-hull-white-swaptions.pdf">Lire la note (PDF)</a></p>
           </div>
         </li>
       </ul>
